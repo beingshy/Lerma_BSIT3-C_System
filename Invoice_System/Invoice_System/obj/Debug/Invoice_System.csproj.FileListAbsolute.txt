@@ -1,0 +1,13 @@
+D:\EMPTY\htdocs\Invoice_System\Invoice_System\bin\Debug\Invoice_System.exe.config
+D:\EMPTY\htdocs\Invoice_System\Invoice_System\bin\Debug\Invoice_System.exe
+D:\EMPTY\htdocs\Invoice_System\Invoice_System\bin\Debug\Invoice_System.pdb
+D:\EMPTY\htdocs\Invoice_System\Invoice_System\bin\Debug\Newtonsoft.Json.dll
+D:\EMPTY\htdocs\Invoice_System\Invoice_System\bin\Debug\Newtonsoft.Json.xml
+D:\EMPTY\htdocs\Invoice_System\Invoice_System\obj\Debug\Invoice_System.csproj.AssemblyReference.cache
+D:\EMPTY\htdocs\Invoice_System\Invoice_System\obj\Debug\Invoice_System.Form1.resources
+D:\EMPTY\htdocs\Invoice_System\Invoice_System\obj\Debug\Invoice_System.Properties.Resources.resources
+D:\EMPTY\htdocs\Invoice_System\Invoice_System\obj\Debug\Invoice_System.csproj.GenerateResource.cache
+D:\EMPTY\htdocs\Invoice_System\Invoice_System\obj\Debug\Invoice_System.csproj.CoreCompileInputs.cache
+D:\EMPTY\htdocs\Invoice_System\Invoice_System\obj\Debug\Invoice_.77FB7508.Up2Date
+D:\EMPTY\htdocs\Invoice_System\Invoice_System\obj\Debug\Invoice_System.exe
+D:\EMPTY\htdocs\Invoice_System\Invoice_System\obj\Debug\Invoice_System.pdb
